@@ -1,12 +1,16 @@
-<h1 align="center">KygekLastPosition</h1>
+# KygekLastPosition
 
-<p align="center">
-<a href="https://github.com/thebigcrafter/KygekLastPosition/releases"><img src="https://img.shields.io/github/v/release/thebigcrafter/KygekLastPosition?style=for-the-badge" alt="GitHub release" /></a>
-<a href="https://github.com/thebigcrafter/KygekLastPosition/blob/main/LICENSE"><img src="https://img.shields.io/github/license/thebigcrafter/KygekLastPosition?style=for-the-badge" alt="License" /></a>
-<a href="https://discord.gg/PykBfE2TZ9"><img src="https://img.shields.io/discord/1087729577004122112?color=7289DA&label=Discord&logo=discord&style=for-the-badge" alt="Discord" /></a>
-</p>
+[![Build](https://github.com/thebigcrafter/KygekLastPosition/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/thebigcrafter/KygekLastPosition/actions/workflows/build.yml)
+[![Latest release](https://img.shields.io/github/v/release/thebigcrafter/KygekLastPosition)](https://github.com/thebigcrafter/KygekLastPosition/releases)
+[![Downloads](https://img.shields.io/github/downloads/thebigcrafter/KygekLastPosition/total)](https://github.com/thebigcrafter/KygekLastPosition/releases)
+[![License](https://img.shields.io/github/license/thebigcrafter/KygekLastPosition)](LICENSE)
+[![Discord](https://img.shields.io/discord/1087729577004122112?label=Discord&color=5865F2&logo=discord)](https://discord.gg/PykBfE2TZ9)
 
-KygekLastPosition is an Axolotl-PM plugin that records player teleport locations and lets a player return to the position before the most recent teleport.
+## Requirements
+
+- PHP 8.4.
+- Axolotl-PM API 5.0.0 minimum, with compatibility checked through PocketMine-MP release 5.52.0.
+- The [Hydrogen](https://github.com/thebigcrafter/Hydrogen) library, included by the consumer's Virion-compatible build configuration
 
 ## Features
 
@@ -17,11 +21,6 @@ KygekLastPosition is an Axolotl-PM plugin that records player teleport locations
 - Check for plugin updates and refresh an outdated configuration through Hydrogen.
 
 Teleport history is not persisted to disk. Reloading or restarting the server clears the history collected by this plugin.
-
-## Requirements
-
-- Axolotl-PM API 5.0.0
-- The [Hydrogen](https://github.com/thebigcrafter/Hydrogen) library, included by the consumer's Virion-compatible build configuration
 
 ## Installation
 
