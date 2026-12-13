@@ -25,7 +25,7 @@
     },
     "require-dev": {
         "phpstan/phpstan": "^2.1",
-        "axolotl-pm/pocketmine-mp": "5.52.0"
+        "axolotl-pm/pocketmine-mp": "5.53.0"
     },
     "autoload-dev": {
         "psr-4": {
